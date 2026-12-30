@@ -42,7 +42,7 @@ I like taking mathematical models and systems ideas all the way to self-containe
 | Project | Summary | Stack |
 | --- | --- | --- |
 | [**ar-lidar-scanner**](https://github.com/tillingspore/ar-lidar-scanner) | Real-time Android 3D scanner powered by ARCore Depth API, a native C++17/JNI voxel fusion and meshing engine, OpenGL ES 2.0 renderer, live UDP streaming to Blender 4.0+ Geometry Nodes, binary PLY export, and VTK ICP alignment. | Kotlin · C++17 / JNI · OpenGL ES · Blender |
-| [**litholab**](https://github.com/tillingspore/litholab) | Zero-dependency, 100% offline browser 3D lithophane generator exporting watertight binary STL meshes for 3D printing, with Web Workers, WebGL2 preview, and BVH ray-casting light simulation. | JavaScript · WebGL2 · Web Workers |
+| [**litholab**](https://github.com/tillingspore/litholab) ([live demo](https://tillingspore.github.io/litholab/)) | Zero-dependency, 100% offline browser 3D lithophane generator exporting watertight binary STL meshes for 3D printing, with Web Workers, WebGL2 preview, and BVH ray-casting light simulation. | JavaScript · WebGL2 · Web Workers |
 
 ---
 
