@@ -79,8 +79,9 @@ I like taking mathematical models and systems ideas all the way to self-containe
       <code>C++20</code> <code>Qt 6</code> <code>pthread</code> <code>SQLite</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/tillingspore/demoflow"><b>demoflow</b></a><br/><br/>
-      Composable Python library for deterministic and stochastic population-dynamics models (ODEs, Leslie/Lefkovitch matrices, Gillespie/tau-leaping, IPMs) with CLI, data export, and CI.<br/><br/>
+      <a href="https://github.com/tillingspore/demoflow"><b>demoflow</b></a>
+      &nbsp;<img alt="In Development" src="https://img.shields.io/badge/In_Development-d97706?style=flat-square" height="18"/><br/><br/>
+      Composable Python library for deterministic and stochastic population-dynamics models (ODEs, Leslie/Lefkovitch matrices, Gillespie/tau-leaping, IPMs) with CLI, data export, and CI. <em>Under active development.</em><br/><br/>
       <code>Python</code> <code>NumPy</code> <code>SciPy</code> <code>Pytest</code>
     </td>
   </tr>
@@ -91,8 +92,9 @@ I like taking mathematical models and systems ideas all the way to self-containe
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/tillingspore/artha"><b>artha</b></a><br/><br/>
-      Passive real-time device security and multi-node LAN monitor using a Rust Hub + Linux Agent architecture (procfs, ARP, journalctl, optional <code>AF_PACKET</code>), deterministic IDS correlation, SQLite WAL, and a SOC-style web dashboard.<br/><br/>
+      <a href="https://github.com/tillingspore/artha"><b>artha</b></a>
+      &nbsp;<img alt="In Development" src="https://img.shields.io/badge/In_Development-d97706?style=flat-square" height="18"/><br/><br/>
+      Passive real-time device security and multi-node LAN monitor using a Rust Hub + Linux Agent architecture (procfs, ARP, journalctl, optional <code>AF_PACKET</code>), deterministic IDS correlation, SQLite WAL, and a SOC-style web dashboard. <em>Under active development.</em><br/><br/>
       <code>Rust</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code> <code>Linux</code>
     </td>
     <td width="50%" valign="top">
