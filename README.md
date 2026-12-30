@@ -1,81 +1,73 @@
-# Hi, I'm Mário 👋
+# Mário Lucena
 
-**Physics graduate · Python developer · Computational researcher**  
-I build software at the intersection of scientific computing, data analysis, and backend engineering.
+**Physics graduate · Systems & scientific software developer**  
+Building numerical simulations, low-level systems, and local-first tools across Python, Rust, C++/CUDA, and Kotlin.
 
-[**Repositories**](https://github.com/tillingspore?tab=repositories) · [**Academic CV (Lattes)**](http://lattes.cnpq.br/4689127452390035) · [**Contact**](mailto:joaomariolucena@gmail.com)
-
----
-
-### About me
-
-I'm a Physics graduate from the **Federal Rural University of Pernambuco (UFRPE), Brazil**, with undergraduate research experience in computational physics, numerical modeling, and data analysis (2021–2026).
-
-I enjoy translating mathematical models into practical software, from numerical simulations to backend applications. My research has also involved neural networks and experiments with reinforcement learning.
-
-- **Current focus:** Python, backend engineering, and scientific software.
-- **Interests:** numerical methods, machine learning, GPU computing, and complex systems.
-- **Open to:** opportunities in software development, backend engineering, and scientific computing.
-- **Based in:** Recife, Brazil.
-
-### Tech stack
-
-**Programming languages**  
-![Python](https://img.shields.io/badge/Python-315E82?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-315E82?style=flat-square&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-334155?style=flat-square&logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-315E82?style=flat-square&logo=javascript&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-334155?style=flat-square&logo=ruby&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-315E82?style=flat-square&logo=postgresql&logoColor=white)
-
-**Web & backend**  
-![HTML5](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-315E82?style=flat-square&logo=css&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-334155?style=flat-square&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-315E82?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-334155?style=flat-square&logo=redis&logoColor=white)
-
-**Scientific & GPU computing**  
-![CUDA](https://img.shields.io/badge/CUDA-315E82?style=flat-square&logo=nvidia&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-334155?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-315E82?style=flat-square&logo=scipy&logoColor=white)
-
-**Testing & development tools**  
-![Pytest](https://img.shields.io/badge/Pytest-334155?style=flat-square&logo=pytest&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-315E82?style=flat-square&logo=ruff&logoColor=white)
-![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-315E82?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-315E82?style=flat-square&logo=githubactions&logoColor=white)
-
-### Featured project
-
-#### [Demoflow — population dynamics in Python](https://github.com/tillingspore/demoflow)
-
-An experimental Python library for composing population-dynamics models and running reproducible numerical simulations.
-
-- **Modeling:** exponential and logistic growth, competition, Lotka–Volterra, structured populations, and integral projection models.
-- **Numerical methods:** Euler, Runge–Kutta (RK4), SciPy-based solvers, and stochastic simulation.
-- **Engineering:** validated configurations, a CLI, data export, automated tests, static checks, and continuous integration.
-
-**Explore:** [Source code](https://github.com/tillingspore/demoflow) · [Documentation](https://github.com/tillingspore/demoflow/tree/main/docs) · [Examples](https://github.com/tillingspore/demoflow/tree/main/examples)
-
-### Research background
-
-During my undergraduate research at UFRPE, I worked on computational models of biological and ecological systems:
-
-- **Zebrafish behavioral simulation (2024–2026):** sensory modeling, neural networks, and experiments with reinforcement learning applied to simulated fish behavior.
-- **Jaguar movement patterns (2023–2024):** statistical analysis of movement trajectories and the Lévy-walk hypothesis.
-- **Prey–predator systems (2021–2023):** spatial interactions, complex networks, and evolutionary dynamics in computational models.
-
-**Recognition:** Honorable Mention for a poster in Statistical Physics, Brazilian Physical Society (2023).
-
-### GitHub activity
-
-[![GitHub contribution streak](https://streak-stats.demolab.com/?user=tillingspore&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
-
+[Repositories](https://github.com/tillingspore?tab=repositories) · [Academic CV (Lattes)](https://lattes.cnpq.br/4689127452390035) · [Email](mailto:joaomariolucena@gmail.com) · Recife, Brazil
 
 ---
 
-Interested in Python, scientific computing, or open-source collaboration? Feel free to [get in touch](mailto:joaomariolucena@gmail.com).
+### About
+
+I'm a Physics graduate from the **Federal Rural University of Pernambuco (UFRPE), Brazil**, with five years of undergraduate research in computational physics, numerical modeling, and behavioral simulation (2021–2026).
+
+I like taking mathematical models and systems ideas all the way to self-contained, tested software — from GPU-accelerated lattice simulations and reinforcement learning agents to passive network security monitors, native desktop/mobile apps, and browser-based 3D geometry tools.
+
+- **Focus:** scientific computing, systems & security tooling, backend engineering, and local-first software.
+- **Interests:** numerical methods, complex systems, reinforcement learning, computer graphics, and cybersecurity.
+- **Open to:** software engineering, backend, systems, and scientific computing opportunities.
+
+---
+
+### Selected Projects
+
+#### Scientific Computing & Simulation
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [**fishai-aquarium**](https://github.com/tillingspore/fishai-aquarium) | TD3 reinforcement-learning agent modeling zebrafish (*Danio rerio*) behavior from experimental trajectories, with fixed-timestep physics, dual-channel raycasting perception, empirical rewards, and a Pygame debug HUD. | Python · PyTorch · NumPy · Pygame |
+| [**presa-predador-migracao-mutacao**](https://github.com/tillingspore/presa-predador-migracao-mutacao) | Spatial prey–predator lattice simulator over fractional Brownian motion resource landscapes with explicit migration, multi-resource mutation, and SQLite genealogy tracking on CPU and GPU. | C++17 · CUDA · OpenMP · Python · SQLite |
+| [**threebody**](https://github.com/tillingspore/threebody) | Native desktop laboratory for the gravitational three-body problem with a decoupled adaptive RK4 engine, parallel 2D parameter-space atlas (up to 64 threads), and searchable SQLite catalog. | C++20 · Qt 6 · pthread · SQLite |
+| [**demoflow**](https://github.com/tillingspore/demoflow) | Composable Python library for deterministic and stochastic population-dynamics models (ODEs, Leslie/Lefkovitch matrices, Gillespie/tau-leaping, IPMs) with CLI, data export, and CI. | Python · NumPy · SciPy · Pytest |
+
+#### Systems, Security & Local-First Software
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [**artha**](https://github.com/tillingspore/artha) | Passive real-time device security and multi-node LAN monitor using a Rust Hub + Linux Agent architecture (procfs, ARP, journalctl, optional `AF_PACKET`), deterministic IDS correlation, SQLite WAL, and a SOC-style web dashboard. | Rust · React · TypeScript · SQLite · Linux |
+| [**narrador**](https://github.com/tillingspore/narrador) | Offline-first book-to-audiobook platform with local TTS inference (Piper, Kokoro, quantized Chatterbox pt-BR via ONNX Runtime), shared Python/Kotlin core, TOFU HTTPS + mDNS LAN streaming, and Web/Android/Android TV/PC clients. | Kotlin · Python · FastAPI · Compose · ONNX |
+
+#### 3D Graphics, Vision & Creative Tools
+
+| Project | Summary | Stack |
+| --- | --- | --- |
+| [**ar-lidar-scanner**](https://github.com/tillingspore/ar-lidar-scanner) | Real-time Android 3D scanner powered by ARCore Depth API, a native C++17/JNI voxel fusion and meshing engine, OpenGL ES 2.0 renderer, live UDP streaming to Blender 4.0+ Geometry Nodes, binary PLY export, and VTK ICP alignment. | Kotlin · C++17 / JNI · OpenGL ES · Blender |
+| [**litholab**](https://github.com/tillingspore/litholab) | Zero-dependency, 100% offline browser 3D lithophane generator exporting watertight binary STL meshes for 3D printing, with Web Workers, WebGL2 preview, and BVH ray-casting light simulation. | JavaScript · WebGL2 · Web Workers |
+
+---
+
+### Research Background
+
+Undergraduate researcher at **UFRPE** (CNPq/PIBIC, 2021–2026), working on computational models of biological and ecological systems:
+
+- **Zebrafish behavioral simulation (2024–2026):** sensory modeling, neural networks, and TD3 reinforcement learning applied to experimental *Danio rerio* trajectories → [`fishai-aquarium`](https://github.com/tillingspore/fishai-aquarium).
+- **Jaguar movement patterns (2023–2024):** statistical analysis of *Panthera onca* trajectories and the Lévy-walk hypothesis across spatial and temporal scales.
+- **Spatial prey–predator & evolutionary dynamics (2021–2023):** complex-network neighborhoods, spatial migration, and trait evolution in CPU/GPU lattice models → [`presa-predador-migracao-mutacao`](https://github.com/tillingspore/presa-predador-migracao-mutacao).
+
+**Recognition:** Honorable Mention for a poster in Statistical Physics, Brazilian Physical Society (SBF, 2023).
+
+---
+
+### Tech Stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | Python · Rust · C / C++20 · Kotlin · JavaScript / TypeScript · SQL |
+| **Scientific & ML** | NumPy · SciPy · PyTorch · ONNX Runtime · CUDA · OpenMP |
+| **Backend, Desktop & Mobile** | FastAPI · Flask · React · Qt 6 · Jetpack Compose · Linux · SQLite · MySQL · Redis |
+| **Graphics & 3D** | OpenGL ES / GLSL · WebGL2 · ARCore · Blender (Python) · PyVista / VTK |
+| **Tooling & Testing** | Git · Docker · GitHub Actions · CMake · Pytest · Ruff |
+
+---
+
+Interested in scientific computing, systems programming, or open-source collaboration? Feel free to [get in touch](mailto:joaomariolucena@gmail.com).
