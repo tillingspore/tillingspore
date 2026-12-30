@@ -25,7 +25,7 @@ I like taking mathematical models and systems ideas all the way to self-containe
 
 | Project | Summary | Stack |
 | --- | --- | --- |
-| [**fishai-aquarium**](https://github.com/tillingspore/fishai-aquarium) | TD3 reinforcement-learning agent modeling zebrafish (*Danio rerio*) behavior from experimental trajectories, with fixed-timestep physics, dual-channel raycasting perception, empirical rewards, and a Pygame debug HUD. | Python · PyTorch · NumPy · Pygame |
+| [**fishai-aquarium**](https://github.com/tillingspore/fishai-aquarium) *(work in progress)* | TD3 reinforcement-learning agent modeling zebrafish (*Danio rerio*) behavior from experimental trajectories, with fixed-timestep physics, dual-channel raycasting perception, empirical rewards, and a Pygame debug HUD. Not yet formally finalized. | Python · PyTorch · NumPy · Pygame |
 | [**presa-predador-migracao-mutacao**](https://github.com/tillingspore/presa-predador-migracao-mutacao) | Spatial prey–predator lattice simulator over fractional Brownian motion resource landscapes with explicit migration, multi-resource mutation, and SQLite genealogy tracking on CPU and GPU. | C++17 · CUDA · OpenMP · Python · SQLite |
 | [**threebody**](https://github.com/tillingspore/threebody) | Native desktop laboratory for the gravitational three-body problem with a decoupled adaptive RK4 engine, parallel 2D parameter-space atlas (up to 64 threads), and searchable SQLite catalog. | C++20 · Qt 6 · pthread · SQLite |
 | [**demoflow**](https://github.com/tillingspore/demoflow) | Composable Python library for deterministic and stochastic population-dynamics models (ODEs, Leslie/Lefkovitch matrices, Gillespie/tau-leaping, IPMs) with CLI, data export, and CI. | Python · NumPy · SciPy · Pytest |
@@ -50,7 +50,7 @@ I like taking mathematical models and systems ideas all the way to self-containe
 
 Undergraduate researcher at **UFRPE** (CNPq/PIBIC, 2021–2026), working on computational models of biological and ecological systems:
 
-- **Zebrafish behavioral simulation (2024–2026):** sensory modeling, neural networks, and TD3 reinforcement learning applied to experimental *Danio rerio* trajectories → [`fishai-aquarium`](https://github.com/tillingspore/fishai-aquarium).
+- **Zebrafish behavioral simulation (2024–2026):** sensory modeling, neural networks, and TD3 reinforcement learning applied to experimental *Danio rerio* trajectories → [`fishai-aquarium`](https://github.com/tillingspore/fishai-aquarium) *(ongoing; not yet formally finalized)*.
 - **Jaguar movement patterns (2023–2024):** statistical analysis of *Panthera onca* trajectories and the Lévy-walk hypothesis across spatial and temporal scales.
 - **Spatial prey–predator & evolutionary dynamics (2021–2023):** complex-network neighborhoods, spatial migration, and trait evolution in CPU/GPU lattice models → [`presa-predador-migracao-mutacao`](https://github.com/tillingspore/presa-predador-migracao-mutacao).
 
